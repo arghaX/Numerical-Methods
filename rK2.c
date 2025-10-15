@@ -1,5 +1,4 @@
-// C program to implement Runge
-// Kutta method
+// C program to implement Runge Kutta 2nd order method
 
 #include <stdio.h>
 
@@ -9,6 +8,8 @@ float dydx(float x, float y)
 {
     return (x + y - 2);
 }
+
+
 
 // Finds value of y for a given x
 // using step size h

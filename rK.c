@@ -1,3 +1,6 @@
+//this is Rungee Kutta $th order
+
+
 #include<stdio.h> 
 
 // A sample differential equation "dy/dx = (x - y)/2" 
