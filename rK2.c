@@ -11,7 +11,8 @@ float dydx(float x, float y)
     return (x + y - 2);
 }
 
-
+//bug fixed here 
+//next stash
 
 // Finds value of y for a given x
 // using step size h
